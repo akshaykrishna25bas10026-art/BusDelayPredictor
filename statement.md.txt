@@ -1,0 +1,26 @@
+## Problem Statement
+
+Public bus transport systems often face unpredictable delays caused by peak time congestion, adverse weather, and high traffic conditions. Passengers, drivers, and operators rarely have real-time information on whether a particular route is likely to be delayed, leading to frustration and inefficiency. There is a need for a lightweight, accessible tool that simulates real-time risk factors and quickly predicts bus delays for common routes without requiring complex machine learning models or online databases.
+
+## Scope of the Project
+
+- Develop a Python-based desktop application with a user-friendly GUI to predict the likelihood of bus delays for selected public routes.
+- Simulate live risk factors using simple logic and rule-based weighting, focusing on peak hours, weather, and traffic conditions.
+- Focus on three predefined routes (101, 202, 303), allowing for future expansion.
+- Solution is educational, lightweight, and offline: it does not integrate with live transport or weather APIs, but can serve as a basis for extended real-time prediction tools.
+
+## Target Users
+
+- Everyday bus passengers and commuters who want a simple way to check if a bus route is likely to be delayed given prevailing real-world conditions.
+- Transport planners and students seeking a basic model for understanding risk factors involved in bus delays.
+- Developers and educators interested in creating or teaching rule-based prediction systems for public transport.
+
+## High-Level Features
+
+- Desktop GUI built with Tkinter for route input and instant results
+- Simulates three key bus delay risk factors (Peak Time, Bad Weather, High Traffic)
+- Route-specific base delay bias for known patterns of congestion
+- Transparent rule-based prediction logic: features, weights, and thresholds clearly displayed
+- Real-time result: "Likely Delayed" or "Expected On Time" based on calculated score
+- Modular, well-documented code suitable for learning, customization, or further development
+
